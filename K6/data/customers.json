@@ -1,0 +1,25 @@
+[
+  { "GSTTypeID": 2, "FirstName": "Customer01", "LastName": "Test", "PAN_No": "ABCDE1001F", "Mobile_No": "9000000001", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer02", "LastName": "Test", "PAN_No": "ABCDE1002F", "Mobile_No": "9000000002", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer03", "LastName": "Test", "PAN_No": "ABCDE1003F", "Mobile_No": "9000000003", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer04", "LastName": "Test", "PAN_No": "ABCDE1004F", "Mobile_No": "9000000004", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer05", "LastName": "Test", "PAN_No": "ABCDE1005F", "Mobile_No": "9000000005", "GSTType": "Un-Register" },
+
+  { "GSTTypeID": 2, "FirstName": "Customer06", "LastName": "Test", "PAN_No": "ABCDE1006F", "Mobile_No": "9000000006", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer07", "LastName": "Test", "PAN_No": "ABCDE1007F", "Mobile_No": "9000000007", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer08", "LastName": "Test", "PAN_No": "ABCDE1008F", "Mobile_No": "9000000008", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer09", "LastName": "Test", "PAN_No": "ABCDE1009F", "Mobile_No": "9000000009", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer10", "LastName": "Test", "PAN_No": "ABCDE1010F", "Mobile_No": "9000000010", "GSTType": "Un-Register" },
+
+  { "GSTTypeID": 2, "FirstName": "Customer11", "LastName": "Test", "PAN_No": "ABCDE1011F", "Mobile_No": "9000000011", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer12", "LastName": "Test", "PAN_No": "ABCDE1012F", "Mobile_No": "9000000012", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer13", "LastName": "Test", "PAN_No": "ABCDE1013F", "Mobile_No": "9000000013", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer14", "LastName": "Test", "PAN_No": "ABCDE1014F", "Mobile_No": "9000000014", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer15", "LastName": "Test", "PAN_No": "ABCDE1015F", "Mobile_No": "9000000015", "GSTType": "Un-Register" },
+
+  { "GSTTypeID": 2, "FirstName": "Customer16", "LastName": "Test", "PAN_No": "ABCDE1016F", "Mobile_No": "9000000016", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer17", "LastName": "Test", "PAN_No": "ABCDE1017F", "Mobile_No": "9000000017", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer18", "LastName": "Test", "PAN_No": "ABCDE1018F", "Mobile_No": "9000000018", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer19", "LastName": "Test", "PAN_No": "ABCDE1019F", "Mobile_No": "9000000019", "GSTType": "Un-Register" },
+  { "GSTTypeID": 2, "FirstName": "Customer20", "LastName": "Test", "PAN_No": "ABCDE1020F", "Mobile_No": "9000000020", "GSTType": "Un-Register" }
+]
